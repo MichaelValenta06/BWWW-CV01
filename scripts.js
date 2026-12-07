@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function initCountdown() {
-  const eventDate = new Date('2026-11-15T21:00:00').getTime();
+  const eventDate = new Date('2026-12-19T21:00:00').getTime();
 
   const daysEl = document.getElementById('days');
   const hoursEl = document.getElementById('hours');
